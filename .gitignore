@@ -1,0 +1,67 @@
+# Heavy data directories
+auto_labels/
+clips/
+fullDS/
+finetuning/
+FineTuned/
+outdoor_training/
+SNMT/
+test/
+signal/
+logs/
+
+# Large video files
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.AVI
+*.mkv
+*.wmv
+*.flv
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Model checkpoints (except the essential ones)
+checkpoints/best_model_with_new_data.pt
+checkpoints/final_finetune_epoch_01.pt
+checkpoints/splash_model_best.pt
+
+# Keep only the latest and best model
+# checkpoints/final_finetune_epoch_02.pt - KEEP THIS
