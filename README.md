@@ -48,10 +48,12 @@ python3 continue_training.py --epochs 5
 ```
 
 ## 🏆 Best Model
-- **File**: `checkpoints/final_finetune_epoch_02.pt`
+- **File**: `checkpoints/final_finetune_epoch_02.pt` (280MB - Download separately)
 - **Performance**: 89.66% Dice Score
 - **Training Data**: 2,580 original + 4,974 weighted new pairs
 - **Architecture**: U-Net ResNet34, 256x256 input
+
+> **📥 Model Download**: Due to GitHub's 100MB file size limit, the trained model needs to be downloaded separately. Contact the repository owner for access to the pre-trained model file.
 
 ## 🎯 Features
 - ✅ Apple M4 MPS optimization with 4-worker parallel processing
@@ -63,7 +65,9 @@ python3 continue_training.py --epochs 5
 - ✅ Auto-labeling with high confidence thresholds (90-95%)
 
 ## 📁 Model Checkpoints
-- `final_finetune_epoch_02.pt` - **BEST MODEL** (89.66% Dice)
+- `final_finetune_epoch_02.pt` - **BEST MODEL** (89.66% Dice) - *Download separately*
+
+> **Note**: Model file is 280MB and needs to be placed in the `checkpoints/` directory. Contact repository owner for access.
 
 ## 🔗 CVAT Integration
 Models deployed as serverless functions accessible at:
